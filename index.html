@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Akshit Kumar | Salesforce Developer</title>
+<meta name="claude:search" content="Personal portfolio of Akshit Kumar, an entry-level Salesforce developer from Bijnor. Styled like a Salesforce Lightning record page with a progress path, two Apex and LWC projects, skills, education and contact links. Clean light design with a dark mode.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#16253b;--mute:#566579;--blue:#0b6fc7;--soft:#e4f0fb;--line:#d8dee8;--green:#2e844a;--done:#0b6fc7;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1828;--card:#15233a;--ink:#e8eef7;--mute:#a3b1c6;--blue:#5db1f5;--soft:#1b3350;--line:#2a3c58;--green:#52c27a;--done:#2a78c2;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1828;--card:#15233a;--ink:#e8eef7;--mute:#a3b1c6;--blue:#5db1f5;--soft:#1b3350;--line:#2a3c58;--green:#52c27a;--done:#2a78c2;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.w{max-width:860px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:10px}
+.top b{font-size:19px}
+.top nav{display:flex;gap:20px}
+.top nav a{color:var(--mute);text-decoration:none;font-weight:600;font-size:16px}
+.top nav a:hover{color:var(--blue)}
+.rec{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:6px;padding:26px;margin-top:8px}
+.rh{display:flex;gap:18px;align-items:center}
+.av{flex:none;width:64px;height:64px;border-radius:8px;background:var(--blue);color:#fff;font-weight:700;font-size:24px;display:grid;place-items:center}
+.rh small{display:block;color:var(--mute);font-size:15px}
+h1{margin:0;font-size:clamp(30px,5vw,42px);line-height:1.15}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px 24px;margin:26px 0 22px}
+.f small{display:block;color:var(--mute);font-size:14px}
+.f span{font-weight:600}
+.ok{color:var(--green)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.b{padding:9px 18px;border-radius:5px;border:1px solid var(--line);text-decoration:none;font-weight:600;color:var(--blue);background:var(--card)}
+.b.p{background:var(--blue);border-color:var(--blue);color:#fff}
+:root:not([data-theme="light"]) .b.p{color:#06223d}
+.path{list-style:none;display:flex;margin:26px 0 0;padding:0;overflow-x:auto}
+.path li{flex:1 0 128px;position:relative;padding:10px 10px 10px 26px;background:var(--soft);font-size:14px;font-weight:600;line-height:1.3;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);margin-right:-6px}
+.path li:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-left:14px}
+.path li small{display:block;font-weight:400;color:var(--mute)}
+.path li.d{background:var(--done);color:#fff}
+.path li.d small{color:#dbeafa}
+.path li.c{background:var(--green);color:#fff}
+.path li.c small{color:#e3f6ea}
+:root:not([data-theme="light"]) .path li.c,:root:not([data-theme="light"]) .path li.d{color:#fff}
+section{padding:46px 0 0}
+h2{font-size:26px;margin:0 0 14px}
+p{margin:0 0 14px;max-width:62ch}
+.pr{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin-bottom:16px}
+.pr h3{margin:0 0 2px;font-size:21px}
+.pr .st{color:var(--mute);font-size:15px;margin:0 0 10px}
+.pr ul{margin:0 0 12px;padding-left:20px}
+.pr li{margin-bottom:5px}
+dl{margin:0;display:grid;grid-template-columns:150px 1fr;gap:10px 18px}
+dt{font-weight:700}dd{margin:0}
+@media (max-width:560px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
+footer{padding:46px 0 60px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="w">
+<div class="top"><b>Akshit Kumar</b><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
+
+<div class="rec">
+<div class="rh"><div class="av" aria-hidden="true">AK</div><div><small>Salesforce Developer</small><h1>Akshit Kumar</h1></div></div>
+<div class="f">
+<div><small>Role</small><span>Entry-level Salesforce Developer</span></div>
+<div><small>Location</small><span>Bijnor, Uttar Pradesh</span></div>
+<div><small>Education</small><span>MCA, July 2026</span></div>
+<div><small>Status</small><span class="ok">Open to work</span></div>
+</div>
+<div class="row"><a class="b p" href="mailto:akshitsalesforce03@gmail.com">Email me</a><a class="b" href="https://www.linkedin.com/in/akshitsalesforce03">LinkedIn</a><a class="b" href="https://github.com/chaudharyakshit21-sketch">GitHub</a></div>
+<ol class="path" aria-label="Journey so far">
+<li class="d">BSc Computer Science<small>2021 to 2024</small></li>
+<li class="d">MCA<small>2024 to 2026</small></li>
+<li class="d">Built 2 Salesforce apps<small>Apex, LWC, Flows</small></li>
+<li class="d">Agentblazer Champion<small>Trailhead</small></li>
+<li class="c">First developer role<small>Looking now</small></li>
+</ol>
+</div>
+
+<section id="about"><h2>About me</h2>
+<p>I’m a Salesforce developer who has just finished my MCA. I like taking a business process that lives in emails and spreadsheets and turning it into something that runs inside Salesforce.</p>
+<p>So far I’ve built a leave management app and an insurance CRM. Both use custom objects, Apex, SOQL and automation, and the leave app has a Lightning Web Component front end. I’m looking for my first full-time role where I can keep building and learn from a team.</p></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="pr"><h3>Employee Leave Tracker</h3><p class="st">Salesforce, Apex, LWC, SOQL, Flows</p>
+<ul><li>An LWC screen where employees submit leave requests and see their leave information.</li><li>Apex controller that handles leave balances, requests, SOQL queries and DML.</li><li>Approval Processes and automation so managers can review requests and the status updates itself.</li></ul>
+<a href="https://github.com/chaudharyakshit21-sketch/Leave-Tracker-System">Code on GitHub</a></div>
+<div class="pr"><h3>Insurance Management System</h3><p class="st">Salesforce CRM, Apex, SOQL</p>
+<ul><li>Custom objects that store customer profiles and insurance policy records.</li><li>Master-Detail and Lookup relationships, validation rules and controlled picklists to keep data consistent.</li><li>SOQL queries to pull up customer and policy information.</li></ul>
+<a href="https://github.com/chaudharyakshit21-sketch/Insurance-Management-System">Code on GitHub</a></div></section>
+
+<section id="skills"><h2>Skills</h2>
+<dl>
+<dt>Salesforce</dt><dd>Apex, SOQL, SOSL, Lightning Web Components, Flows, Approval Processes, custom objects, Lookup and Master-Detail relationships, validation rules, Agentforce</dd>
+<dt>Languages</dt><dd>Java, Python, JavaScript, HTML, CSS</dd>
+<dt>Tools</dt><dd>Developer Console, Git, GitHub, Jira, debugging, Agile and Scrum</dd>
+<dt>Certification</dt><dd>Trailhead Agentblazer Champion rank</dd>
+</dl></section>
+
+<section id="contact"><h2>Contact</h2>
+<p>The quickest way to reach me is email. I reply within a day or two.</p>
+<div class="row"><a class="b p" href="mailto:akshitsalesforce03@gmail.com">akshitsalesforce03@gmail.com</a><a class="b" href="https://www.linkedin.com/in/akshitsalesforce03">LinkedIn</a><a class="b" href="https://github.com/chaudharyakshit21-sketch">GitHub</a></div></section>
+<footer>Akshit Kumar, Bijnor, Uttar Pradesh, India</footer>
+</div>
+</body>
+</html>
